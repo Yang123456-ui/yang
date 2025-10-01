@@ -1,0 +1,85 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f5f5;
+  font-family: "Microsoft YaHei", sans-serif;
+  min-height: 100vh;
+  position: relative;
+  padding: 20px; /* 给页面加内边距，避免按钮贴边 */
+}
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 400px;
+  margin: 50px auto; /* 居中显示 */
+  position: relative;
+  z-index: 10;
+}
+
+h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+p {
+  margin-bottom: 20px;
+  color: #666;
+}
+
+.emoji {
+  font-size: 80px;
+  margin-bottom: 25px;
+  transition: transform 0.3s;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-around;
+  min-height: 50px;
+}
+
+button {
+  padding: 12px 30px;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.3s;
+  min-width: 100px; /* 固定最小宽度，避免尺寸异常 */
+  min-height: 40px; /* 固定最小高度 */
+}
+
+#accept {
+  background: #28a745;
+  position: relative;
+}
+
+#accept:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+#reject {
+  background: #dc3545;
+  position: relative;
+  transition: all 0.3s ease; /* 平滑移动动画 */
+  z-index: 5; /* 确保在容器下方，不遮挡主要内容 */
+}
+
+#reject:hover {
+  background: #c82333;
+  transform: scale(1.05);
+}
+
+#reject.moved {
+  position: absolute;
+}
